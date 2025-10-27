@@ -1,0 +1,73 @@
+*{
+  font-family:'outfit', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color:#7b879d;
+}
+
+#qr-containar {
+  width: 350px;
+  height: 520px;
+  background-color:#fff;
+  border-radius: 20px;
+  margin-top: 7rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.qr-code-img {
+  text-align: center;
+
+
+}
+.qr-code-img img {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 25px;
+
+}
+
+h2 {
+  text-align: center;
+  padding: 0 1.3rem;
+  color: #1f3251;
+}
+p {
+  font-size: 15px;
+  text-align: center;
+  color: #7b879d;
+  padding: 1rem 3rem;
+
+}
+
+h5 {
+  text-align: center;
+  padding: 0 1.3rem;
+  color: #1f3251
+}
+
+/*
+
+
+
+
+media oueries
+
+
+
+
+
+
+*/
+
+@media screen and (max-width: 480px) {
+  #qr-containar {
+    margin-top: 2rem;
+    width: 93%;
+}
+
+}
